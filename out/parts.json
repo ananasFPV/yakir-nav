@@ -1,0 +1,149 @@
+{
+ "01_base": {
+  "color": "shell"
+ },
+ "02_cover": {
+  "color": "shell"
+ },
+ "03_pcb": {
+  "color": "pcb"
+ },
+ "03c_esp32s3_module": {
+  "color": "metal"
+ },
+ "03c_esp32s3_pcb": {
+  "color": "pcbdark"
+ },
+ "03c_imu_icm42688": {
+  "color": "chip"
+ },
+ "03c_baro_bmp390": {
+  "color": "chip"
+ },
+ "03c_can_sn65hvd230": {
+  "color": "chip"
+ },
+ "03c_ldo_3v3": {
+  "color": "chip"
+ },
+ "03c_sd_slot": {
+  "color": "metal"
+ },
+ "03c_jst_gh_4p": {
+  "color": "white"
+ },
+ "03c_led_ws2812": {
+  "color": "white"
+ },
+ "03c_tact_switch": {
+  "color": "chip"
+ },
+ "03c_tact_cap": {
+  "color": "chip"
+ },
+ "03c_buzzer": {
+  "color": "chip"
+ },
+ "03c_cap1": {
+  "color": "tan"
+ },
+ "03c_cap2": {
+  "color": "tan"
+ },
+ "03c_cap3": {
+  "color": "tan"
+ },
+ "03c_crystal": {
+  "color": "metal"
+ },
+ "04_gnss_pcb": {
+  "color": "pcbblue"
+ },
+ "04_gnss_patch": {
+  "color": "ceramic"
+ },
+ "04_gnss_silver": {
+  "color": "silver"
+ },
+ "04_gnss_shield": {
+  "color": "metal"
+ },
+ "05_button": {
+  "color": "tpu"
+ },
+ "06_lightpipe": {
+  "color": "clear"
+ },
+ "07_mount": {
+  "color": "mount"
+ },
+ "08_screw_-1_-1": {
+  "color": "steel"
+ },
+ "09_insert_-1_-1": {
+  "color": "brass"
+ },
+ "08_screw_-1_1": {
+  "color": "steel"
+ },
+ "09_insert_-1_1": {
+  "color": "brass"
+ },
+ "08_screw_1_-1": {
+  "color": "steel"
+ },
+ "09_insert_1_-1": {
+  "color": "brass"
+ },
+ "08_screw_1_1": {
+  "color": "steel"
+ },
+ "09_insert_1_1": {
+  "color": "brass"
+ },
+ "10_obd_shell_bottom": {
+  "color": "shell"
+ },
+ "11_obd_shell_top": {
+  "color": "shell"
+ },
+ "12_j1962_shroud": {
+  "color": "black"
+ },
+ "12_j1962_pins": {
+  "color": "brass"
+ },
+ "13_obd_pcb": {
+  "color": "pcb"
+ },
+ "13c_obd_comp0": {
+  "color": "chip"
+ },
+ "13c_obd_comp1": {
+  "color": "chip"
+ },
+ "13c_obd_comp2": {
+  "color": "chip"
+ },
+ "13c_obd_comp3": {
+  "color": "chip"
+ },
+ "13c_obd_comp4": {
+  "color": "chip"
+ },
+ "14_obd_screw": {
+  "color": "steel"
+ },
+ "15_strain_relief_obd": {
+  "color": "tpu"
+ },
+ "15_strain_relief_puck": {
+  "color": "tpu"
+ },
+ "16_cable": {
+  "color": "cable"
+ },
+ "17_lock_pin": {
+  "color": "steel"
+ }
+}
